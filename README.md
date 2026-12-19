@@ -14,6 +14,8 @@ The script runs BGRSOD on the `.mat` datasets in the `Datesets` directory. Each 
 
 ## Parameter Settings
 
+Based on these observations, we recommend setting **α = 0.5** as the default permeation coefficient for BGRSOD, while ω<sub>s</sub> should be adjusted according to the data scale.
+
 The following parameter grid is used:
 
 | Parameter | Search range          | Step                 |
